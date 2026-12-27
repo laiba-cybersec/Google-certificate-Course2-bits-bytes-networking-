@@ -1,4 +1,4 @@
-## Course 2:  Bits and Bytes Computer Networking 
+ 
 ## Course 2: Bits and Bytes of Computer Networking
 
 ### Module 2: The Network Layer

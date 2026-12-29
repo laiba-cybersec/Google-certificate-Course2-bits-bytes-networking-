@@ -93,4 +93,4 @@
 
 ---
 
-## Next Module: Module 5 — Connecting to the Internet
+## Next Module: [Module 5 — Connecting to the Internet](module-5-connecting-to-the-internet.md)

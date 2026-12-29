@@ -10,10 +10,7 @@
 ## 1. Introduction to Network Services
 - **What I Learned:** How core networking services coordinate addressing, naming, routing, and security across devices.
 - **Key Takeaways:** Network services abstract low-level details so users and applications can communicate reliably.
-- **Grade / Solved:** Covered in [Module 4 challenge: Networking Services] — **80%**.
-- **Screenshot:** 
-<img width="1366" height="768" alt="Screenshot (196)" src="https://github.com/user-attachments/assets/9e71ad09-81cd-45ac-8e42-fcd0a7d0d1ad" />
-
+  
 
 
 ---
@@ -23,7 +20,8 @@
 - **Key Takeaways:** There are **13** logical root server identities globally; standard DNS queries mainly use **UDP**.
 - **Grade / Solved:** [Test your knowledge: Name Resolution]— **100%**.
 - **Screenshot:**
-<img width="1366" height="768" alt="Screenshot (197)" src="https://github.com/user-attachments/assets/cab1a188-e5b6-4dba-bfe3-196449a54def" />
+<img width="1366" height="768" alt="Screenshot (196)" src="https://github.com/user-attachments/assets/029a3ee3-bbdf-4bb3-a9d1-e6b49383bc02" />
+
 
 ---
 
@@ -32,7 +30,8 @@
 - **Key Takeaways:** `A` maps to IPv4, `MX` handles mail exchange, FQDN max length is **255** chars, round robin balances traffic, and zone files include `A`, `NS`, and `SOA`.
 - **Grade / Solved:** [Test your knowledge: Name Resolution in Practice] — **80%**.
 - **Screenshot:** 
-<img width="1366" height="768" alt="Screenshot (198)" src="https://github.com/user-attachments/assets/1d773d0d-e74c-41e1-8337-bce97c52c7e2" />
+<img width="1366" height="768" alt="Screenshot (197)" src="https://github.com/user-attachments/assets/84435608-57ed-4371-abae-3397c1865d78" />
+
 
 ---
 
@@ -41,7 +40,7 @@
 - **Key Takeaways:** DORA starts with **DHCP Discovery**; **Dynamic** and **Fixed** allocations are core modes; fixed allocation ties to hardware/MAC address.
 - **Grade / Solved:** [Test your knowledge: Dynamic Host Configuration Protocol] — **80%**.
 - **Screenshot:** 
-<img width="1366" height="768" alt="Screenshot (199)" src="https://github.com/user-attachments/assets/209eb4fb-28fb-4add-a0f9-d30a2580c54c" />
+<img width="1366" height="768" alt="Screenshot (198)" src="https://github.com/user-attachments/assets/1a25be62-931c-4752-9b19-e4e1da701d31" />
 
 ---
 
@@ -50,7 +49,8 @@
 - **Key Takeaways:** Mitigates IPv4 exhaustion; **ARIN** covers USA & Canada; **IPv6** is the long-term scaling solution.
 - **Grade / Solved:** [Test your knowledge: Network Address Translation] — **100%**.
 - **Screenshot:** 
-<img width="1366" height="768" alt="Screenshot (200)" src="https://github.com/user-attachments/assets/493acbc4-6d17-4456-80ca-6d3a2f0a854c" />
+<img width="1366" height="768" alt="Screenshot (199)" src="https://github.com/user-attachments/assets/23f33428-6e7e-48dc-b5ad-eb514bfe7370" />
+
 
 ---
 
@@ -59,7 +59,8 @@
 - **Key Takeaways:** VPNs use tunneling (often encapsulating network-layer payloads); reverse proxies support load balancing and TLS encryption/decryption.
 - **Grade / Solved:** [Test your knowledge: VPNs & Proxies] — **100%**.
 - **Screenshot:** 
-<img width="1366" height="768" alt="Screenshot (202)" src="https://github.com/user-attachments/assets/4a56803e-49f1-48e8-8023-4e53a85e543f" />
+<img width="1366" height="768" alt="Screenshot (200)" src="https://github.com/user-attachments/assets/4a257dd7-6d5e-4d20-8aa7-bfe707dcb7d2" />
+
 
 ---
 
@@ -68,6 +69,7 @@
 - **Key Takeaways:** Start troubleshooting by verifying connectivity and service role before changing configuration.
 - **Grade / Solved:** [Test your knowledge: Networking Services Simulation] — **100%**.
 - **Screenshot:** 
+<img width="1366" height="768" alt="Screenshot (202)" src="https://github.com/user-attachments/assets/e798c78a-1d19-4f4e-8723-58724b61feba" />
 
 ---
 
@@ -76,6 +78,7 @@
 - **Key Takeaways:** Careful distinction between `CNAME`/subdomains, UDP connectionless behavior, port forwarding, and reverse proxies prevents exam mistakes.
 - **Grade / Solved:** [Module 4 challenge: Networking Services]— **80%** (Passed).
 - **Screenshot:** 
+<img width="1366" height="768" alt="Screenshot (203)" src="https://github.com/user-attachments/assets/befa2603-35a7-4059-a2e3-85fa4793bfbe" />
 
 ---
 

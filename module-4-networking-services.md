@@ -12,7 +12,8 @@
 - **Key Takeaways:** Network services abstract low-level details so users and applications can communicate reliably.
 - **Grade / Solved:** Covered in [Module 4 challenge: Networking Services] — **80%**.
 - **Screenshot:** 
-<img width="1366" height="768" alt="Screenshot (196)" src="https://github.com/user-attachments/assets/c5d91f8c-6003-42ba-be80-999e07002a85" />
+![Uploading Screenshot (194).png…]()
+
 
 ---
 

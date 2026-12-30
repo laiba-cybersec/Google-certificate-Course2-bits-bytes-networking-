@@ -28,7 +28,7 @@
 ## 3. WANs
 - **What I Learned:** How Wide Area Networks connect distant LANs across demarcation points, local loops, and ISPs.
 - **Key Takeaways:** Demarcation leads to the **local loop** toward the ISP core; site-to-site VPNs encrypt traffic over **ISP** transport.
-- **Grade / Solved:** [Test your knowledge: WANs]— **100%**.
+- **Grade / Solved:** [Test your knowledge: WANs]— **80%**.
 - **Screenshot:** `
 <img width="1366" height="768" alt="Screenshot (206)" src="https://github.com/user-attachments/assets/516cdf61-5c80-4554-a6ee-430751f4cbb3" />
 
@@ -43,19 +43,13 @@
 
 ---
 
-## 5. Wireless Channels
-- **What I Learned:** Managing channel spacing and overlap to reduce interference in 2.4 GHz wireless environments.
-- **Key Takeaways:** Separate neighboring APs and channels (`A`, `B`, `C`) to avoid co-channel/adjacent overlap; verify each scenario before submitting.
-- **Grade / Solved:** [Test your knowledge: Wireless Channels — **80%**.
-- **Screenshot:** 
-
----
-
 ## 6. Module Review
-- **What I Learned:** Consolidating POTS/dial-up, broadband mediums, WAN demarcation/local loops, 802.11 wireless basics, and channel planning.
+- **What I Learned:** Consolidating POTS/dial-up, broadband mediums, WAN demarcation/local loops, 802.11 wireless basics, channel planning  and adjust channel A, B,C away from neighboring AP to minimize and overlap and interference .
 - **Key Takeaways:** Review differences in throughput, interference, and ISP handoffs before attempting the graded challenge.
 - **Grade / Solved:** **100%**.
 - **Screenshot:** `
+<img width="1366" height="768" alt="Screenshot (210)" src="https://github.com/user-attachments/assets/d2664b6d-518f-4e43-9aa1-66b14219b204" />
+<img width="1366" height="768" alt="Screenshot (209)" src="https://github.com/user-attachments/assets/f7e7824c-86c6-4167-b63f-e92db3552bce" />
 
 ---
 
@@ -64,16 +58,15 @@
 - **Key Takeaways:** Modems, always-on broadband, 24-channel T1 lines, SDSL, coaxial cable, FTTP, frequency bands, AP bridging, MAC filtering, and cellular overlap avoidance.
 - **Grade / Solved:** [Module 5 challenge: Limitations of the Internet]— **100%** 
 - **Screenshot:** 
+<img width="1366" height="768" alt="Screenshot (211)" src="https://github.com/user-attachments/assets/cf6d7421-82d7-45d6-a5b9-a156d4f429ec" />
 
 ---
 
 ## Progress & Grades Sequence
-1. **POTS and Dial-up** — **100%**
-2. **Broadband Internet** — **100%**
-3. **WANs** — **100%**
-4. **Wireless Networking** — **100%**
-5. **Wireless Channels** — **80%**
-6. **Module Review** — **100%**
-7. **Module 5 Challenge (Graded)** — **100%**
+. **POTS and Dial-up** — **100%**
+. **Broadband Internet** — **100%**
+. **WANs** — **80%**  
+. **Module Review** — **100%**
+. **Module 5 Challenge (Graded)** — **100%**
 
-8. **Module 6[] (Module------)
+8. **Module 6[Troubleshooting and Future of Networking ] (Module-6-troubleshooting-and-future-of-networking.md)

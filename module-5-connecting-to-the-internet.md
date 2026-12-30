@@ -28,7 +28,7 @@
 ## 3. WANs
 - **What I Learned:** How Wide Area Networks connect distant LANs across demarcation points, local loops, and ISPs.
 - **Key Takeaways:** Demarcation leads to the **local loop** toward the ISP core; site-to-site VPNs encrypt traffic over **ISP** transport.
-- **Grade / Solved:** [Test your knowledge: WANs]— **80%**.
+- **Grade / Solved:** [Test your knowledge: WANs]— **100%**.
 - **Screenshot:** `
 <img width="1366" height="768" alt="Screenshot (206)" src="https://github.com/user-attachments/assets/516cdf61-5c80-4554-a6ee-430751f4cbb3" />
 
@@ -37,7 +37,7 @@
 ## 4. Wireless Networking
 - **What I Learned:** Core 802.11 Wi-Fi concepts, frequency bands, frame control, and modern security standards.
 - **Key Takeaways:** Common bands are **2.4 GHz** and **5 GHz**; **WPA3** succeeds **WPA2**; 802.11 headers include **Frame control**.
-- **Grade / Solved:** [Test your knowledge: Wireless Networking] — **100%**.
+- **Grade / Solved:** [Test your knowledge: Wireless Networking] — **80%**.
 - **Screenshot:** 
 <img width="1366" height="768" alt="Screenshot (208)" src="https://github.com/user-attachments/assets/66e5cf6a-def8-4601-b57a-dd8dc6338378" />
 
@@ -49,7 +49,7 @@
 - **Grade / Solved:** **100%**.
 - **Screenshot:** `
 <img width="1366" height="768" alt="Screenshot (210)" src="https://github.com/user-attachments/assets/d2664b6d-518f-4e43-9aa1-66b14219b204" />
-<img width="1366" height="768" alt="Screenshot (209)" src="https://github.com/user-attachments/assets/f7e7824c-86c6-4167-b63f-e92db3552bce" />
+
 
 ---
 
@@ -69,4 +69,4 @@
 . **Module Review** — **100%**
 . **Module 5 Challenge (Graded)** — **100%**
 
-8. **Module 6[Troubleshooting and Future of Networking ] (Module-6-troubleshooting-and-future-of-networking.md)
+8. **Module 6[Troubleshooting and Future of Networking ](module-6-troubleshooting-and-future-of-networking.md)

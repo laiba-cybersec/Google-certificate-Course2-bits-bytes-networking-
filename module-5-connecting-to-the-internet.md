@@ -69,4 +69,4 @@
 . **Module Review** — **100%**
 . **Module 5 Challenge (Graded)** — **100%**
 
-8. **Module 6[Troubleshooting and Future of Networking ](module-6-troubleshooting-and-future-of-networking.md)
+8. **Module 6[Troubleshooting and Future of Networking ](module-6-troubleshooting-and-the-future-of-networking.md)

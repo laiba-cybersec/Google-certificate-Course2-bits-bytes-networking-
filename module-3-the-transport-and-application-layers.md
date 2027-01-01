@@ -39,7 +39,7 @@
 
 - **Coach Dialogue:** **Completed** ([Coach dialogue: Explore data integrity with TCP] — Explained TCP's role, `ACK` flag confirmation, and sequence-number/timeout retransmission.
 **Screenshort:**
-![Uploading Screenshot (218).png…]()
+!<img width="1366" height="768" alt="Screenshot (218)" src="https://github.com/user-attachments/assets/e3c87336-64a9-45b3-a09f-28ee23150a10" />
 
 - - **Study Guide Challenge:** **100%** ([Module 3 challenge: The Transport and Application Layer]
   - Solved Key (1–15): `1-A` (demultiplexing), `2-C` (Data offset), `3-A` (Acknowledgement number), `4-D` (three-way handshake), `5-A` (ESTABLISHED), `6-B` (discard on IP checksum mismatch), `7-D` (Sequence numbers), `8-D` (session layer), `9-B` (SYN), `10-C` (PSH), `11-A` (payload), `12-A` (application), `13-C` (ephemeral), `14-C` (Sequential), `15-A` (Sequence number).

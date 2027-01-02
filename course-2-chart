@@ -1,4 +1,8 @@
-## Chart Summary
+## Chart Summary:
+
+
+
+
 flowchart TD
     START["Course 2: The Bits and Bytes of Computer Networking<br/>MIS & Networking Fundamentals"] --> M1
 

@@ -46,3 +46,8 @@ Notes and reference summary for **Module 6** of *The Bits and Bytes of Computer 
 
 - **Status:** Passed (2 of 3 attempts used)
 - **Keys:** Error detection, ICMP, tracert, -z and -v flags, Server, 8.8.4.4, Cloud computing, 128, IPv6 compression, 16-bit
+
+
+
+## Certificate 
+<img width="1366" height="768" alt="Screenshot (222)" src="https://github.com/user-attachments/assets/95f29795-b7ed-491d-bda1-8b6474f23c5b" />

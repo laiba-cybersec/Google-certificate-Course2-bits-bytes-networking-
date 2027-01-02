@@ -1,4 +1,6 @@
-## chart Summary :
+## Chart Summary
+
+```mermaid
 flowchart TD
     START["Course 2: The Bits and Bytes of Computer Networking<br/>MIS & Networking Fundamentals"] --> M1
 
@@ -13,7 +15,8 @@ flowchart TD
     M2 --> M3["Module 3: Transport & Application Layers<br/>TCP vs. UDP, Ports, DNS, DHCP, HTTP/HTTPS"]
     M3 --> M4["Module 4: Networking Services<br/>Directory Services, VPNs, Proxies, Cloud Basics"]
     M4 --> M5["Module 5: Connecting to the Internet<br/>WAN, Modems, Fiber, Wireless & Troubleshooting"]
-
     M5 --> M6["Module 6: Troubleshooting & Future of Networking<br/>Connectivity Checks · 85%"]
-
     M6 --> OUT["MIS & GRC Portfolio Outcome<br/>Resilient Infrastructure & Audit Readiness"]
+```
+
+    
